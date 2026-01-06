@@ -46,7 +46,7 @@
     "@tauri-apps/plugin-opener": "^2.2.6",
     "@tauri-apps/plugin-os": "2.0.0",
     "@tauri-apps/plugin-process": "2.0.0",
-    "@tauri-apps/plugin-shell": ">=2.0.1",
+    "@tauri-apps/plugin-shell": ">=2.3.3",
     "@tauri-apps/plugin-store": "2.1.0",
     "@tauri-apps/plugin-updater": "2.0.0",
     "@ts-rest/core": "^3.52.1",
@@ -76,7 +76,7 @@
     "@types/uuid": "^9.0.8",
     "cross-env": "^7.0.3",
     "typescript": "^5.7.2",
-    "vite": "^6.3.5",
+    "vite": "^6.4.1",
     "vite-tsconfig-paths": "^5.0.1"
   }
 }
