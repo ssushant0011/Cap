@@ -76,7 +76,7 @@
     "@types/uuid": "^9.0.8",
     "cross-env": "^7.0.3",
     "typescript": "^5.7.2",
-    "vite": "^6.3.5",
+    "vite": "^6.4.1",
     "vite-tsconfig-paths": "^5.0.1"
   }
 }
